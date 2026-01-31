@@ -1,0 +1,16 @@
+{
+  "name": "markhint-0.1",
+  "version": "1.0.0",
+  "description": "Strategic Intelligence Platform",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["ai", "tactical", "intelligence", "gemini"],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
